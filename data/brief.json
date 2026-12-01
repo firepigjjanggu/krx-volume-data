@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T12:24:48+09:00",
+  "generated_at": "2026-12-01T18:59:37+09:00",
   "status": "ok",
   "errors": [],
   "kr": {
@@ -1104,44 +1104,237 @@
   "us": {
     "available": true,
     "omit_reason": null,
-    "session": "2026-11-27",
-    "age_days": 4,
+    "session": "2026-11-30",
+    "age_days": 1,
     "has_exchange_split": true,
     "nyse": {
-      "over20_count": 1,
-      "threshold": 20,
+      "over20_count": 253,
+      "threshold": 260,
       "items": [
         {
-          "name": "Verisign",
-          "ticker": "VRSN",
+          "name": "Regency Centers",
+          "ticker": "REG",
           "exchange": "NYSE",
-          "close": 320.2,
-          "change_pct": 0.23,
-          "volume": 1481400,
-          "ratio": 1.4,
+          "close": 73.87,
+          "change_pct": -2.52,
+          "volume": 18246200,
+          "ratio": 11.2,
+          "streak": 1
+        },
+        {
+          "name": "Mid-America Apartment Communities",
+          "ticker": "MAA",
+          "exchange": "NYSE",
+          "close": 116.0,
+          "change_pct": -1.27,
+          "volume": 9921600,
+          "ratio": 8.9,
+          "streak": 1
+        },
+        {
+          "name": "Weyerhaeuser",
+          "ticker": "WY",
+          "exchange": "NYSE",
+          "close": 20.81,
+          "change_pct": -0.1,
+          "volume": 61910600,
+          "ratio": 8.2,
+          "streak": 1
+        },
+        {
+          "name": "Gen Digital",
+          "ticker": "GEN",
+          "exchange": "NYSE",
+          "close": 30.0,
+          "change_pct": -1.54,
+          "volume": 56339700,
+          "ratio": 7.9,
+          "streak": 1
+        },
+        {
+          "name": "Cooper Companies (The)",
+          "ticker": "COO",
+          "exchange": "NYSE",
+          "close": 60.82,
+          "change_pct": -2.34,
+          "volume": 16943500,
+          "ratio": 7.1,
+          "streak": 1
+        },
+        {
+          "name": "McCormick & Company",
+          "ticker": "MKC",
+          "exchange": "NYSE",
+          "close": 48.14,
+          "change_pct": -3.06,
+          "volume": 27356100,
+          "ratio": 6.8,
+          "streak": 1
+        },
+        {
+          "name": "Textron",
+          "ticker": "TXT",
+          "exchange": "NYSE",
+          "close": 83.13,
+          "change_pct": 1.22,
+          "volume": 13009500,
+          "ratio": 6.7,
+          "streak": 1
+        },
+        {
+          "name": "Deckers Brands",
+          "ticker": "DECK",
+          "exchange": "NYSE",
+          "close": 83.42,
+          "change_pct": -4.05,
+          "volume": 18756300,
+          "ratio": 5.7,
+          "streak": 1
+        },
+        {
+          "name": "Lennox International",
+          "ticker": "LII",
+          "exchange": "NYSE",
+          "close": 349.1,
+          "change_pct": -0.27,
+          "volume": 3333700,
+          "ratio": 5.4,
+          "streak": 1
+        },
+        {
+          "name": "Loews Corporation",
+          "ticker": "L",
+          "exchange": "NYSE",
+          "close": 110.22,
+          "change_pct": -1.01,
+          "volume": 3039000,
+          "ratio": 3.9,
           "streak": 1
         }
       ]
     },
     "nasdaq": {
-      "over20_count": 1,
-      "threshold": 20,
+      "over20_count": 51,
+      "threshold": 80,
       "items": [
         {
-          "name": "Vertex Pharmaceuticals",
-          "ticker": "VRTX",
+          "name": "Moderna",
+          "ticker": "MRNA",
           "exchange": "NASDAQ",
-          "close": 534.57,
-          "change_pct": -5.24,
-          "volume": 2130900,
-          "ratio": 1.3,
+          "close": 243.8,
+          "change_pct": 6.63,
+          "volume": 37213500,
+          "ratio": 4.0,
+          "streak": 1
+        },
+        {
+          "name": "MicroStrategy",
+          "ticker": "MSTR",
+          "exchange": "NASDAQ",
+          "close": 79.55,
+          "change_pct": -2.54,
+          "volume": 50846600,
+          "ratio": 2.4,
+          "streak": 1
+        },
+        {
+          "name": "Western Digital",
+          "ticker": "WDC",
+          "exchange": "NASDAQ",
+          "close": 321.63,
+          "change_pct": 10.11,
+          "volume": 15605700,
+          "ratio": 2.0,
+          "streak": 1
+        },
+        {
+          "name": "Gilead Sciences",
+          "ticker": "GILD",
+          "exchange": "NASDAQ",
+          "close": 175.06,
+          "change_pct": -1.1,
+          "volume": 12814100,
+          "ratio": 2.0,
+          "streak": 1
+        },
+        {
+          "name": "Honeywell Technologies",
+          "ticker": "HON",
+          "exchange": "NASDAQ",
+          "close": 228.18,
+          "change_pct": -0.13,
+          "volume": 5312000,
+          "ratio": 1.9,
+          "streak": 1
+        },
+        {
+          "name": "Old Dominion",
+          "ticker": "ODFL",
+          "exchange": "NASDAQ",
+          "close": 175.89,
+          "change_pct": -0.07,
+          "volume": 3724400,
+          "ratio": 1.9,
+          "streak": 1
+        },
+        {
+          "name": "Automatic Data Processing",
+          "ticker": "ADP",
+          "exchange": "NASDAQ",
+          "close": 315.16,
+          "change_pct": -1.34,
+          "volume": 4317200,
+          "ratio": 1.9,
+          "streak": 1
+        },
+        {
+          "name": "Amgen",
+          "ticker": "AMGN",
+          "exchange": "NASDAQ",
+          "close": 466.52,
+          "change_pct": -1.59,
+          "volume": 5330900,
+          "ratio": 1.9,
+          "streak": 1
+        },
+        {
+          "name": "Cadence Design Systems",
+          "ticker": "CDNS",
+          "exchange": "NASDAQ",
+          "close": 306.92,
+          "change_pct": 0.99,
+          "volume": 3679400,
+          "ratio": 1.8,
+          "streak": 1
+        },
+        {
+          "name": "Exelon",
+          "ticker": "EXC",
+          "exchange": "NASDAQ",
+          "close": 45.93,
+          "change_pct": -1.56,
+          "volume": 15502400,
+          "ratio": 1.8,
           "streak": 1
         }
       ]
     },
     "all": null,
     "streaks": {
-      "2": [],
+      "2": [
+        {
+          "name": "Verisign",
+          "ticker": "VRSN",
+          "ratio": 2.1,
+          "streak": 2
+        },
+        {
+          "name": "Vertex Pharmaceuticals",
+          "ticker": "VRTX",
+          "ratio": 1.6,
+          "streak": 2
+        }
+      ],
       "3": [],
       "4plus": []
     }
