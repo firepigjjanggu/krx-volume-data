@@ -1,27 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T12:21:39+09:00",
+  "generated_at": "2026-12-01T12:24:48+09:00",
   "status": "ok",
   "errors": [],
   "kr": {
     "date": "2026-11-27",
-    "integrated_count": 4132,
-    "source": "repo+marcap",
-    "repo_days_used": [
-      "2026-11-27"
-    ],
+    "integrated_count": 0,
+    "source": "marcap_only",
+    "repo_days_used": [],
     "kospi": {
-      "over20_count": 78,
+      "over20_count": 76,
       "threshold": 170,
       "items": [
         {
           "name": "동양고속",
           "code": "084670",
           "grp": "코스피",
-          "close": 35700,
-          "change_pct": 6.89,
+          "close": 36550,
+          "change_pct": 9.43,
           "volume_shown": 2850090,
-          "amount_shown": 101748213000,
+          "amount_shown": 104489962325,
           "ratio": 34.7,
           "integrated": false
         },
@@ -32,7 +30,7 @@
           "close": 199200,
           "change_pct": 0.71,
           "volume_shown": 165478,
-          "amount_shown": 32963217600,
+          "amount_shown": 35215559350,
           "ratio": 23.2,
           "integrated": false
         },
@@ -40,10 +38,10 @@
           "name": "더본코리아",
           "code": "475560",
           "grp": "코스피",
-          "close": 14580,
-          "change_pct": 14.53,
+          "close": 14660,
+          "change_pct": 15.16,
           "volume_shown": 261753,
-          "amount_shown": 3816358740,
+          "amount_shown": 3892502060,
           "ratio": 17.3,
           "integrated": false
         },
@@ -51,10 +49,10 @@
           "name": "영흥",
           "code": "012160",
           "grp": "코스피",
-          "close": 1970,
-          "change_pct": 29.95,
+          "close": 1920,
+          "change_pct": 26.65,
           "volume_shown": 617278,
-          "amount_shown": 1216037660,
+          "amount_shown": 1120191785,
           "ratio": 16.2,
           "integrated": false
         },
@@ -62,10 +60,10 @@
           "name": "아세아제지",
           "code": "002310",
           "grp": "코스피",
-          "close": 6240,
-          "change_pct": 3.83,
+          "close": 6220,
+          "change_pct": 3.49,
           "volume_shown": 325366,
-          "amount_shown": 2030283840,
+          "amount_shown": 2015587515,
           "ratio": 4.9,
           "integrated": false
         },
@@ -73,10 +71,10 @@
           "name": "한화갤러리아",
           "code": "452260",
           "grp": "코스피",
-          "close": 1984,
-          "change_pct": 4.15,
+          "close": 1977,
+          "change_pct": 3.78,
           "volume_shown": 2509069,
-          "amount_shown": 4977992896,
+          "amount_shown": 4986036587,
           "ratio": 4.0,
           "integrated": false
         },
@@ -84,33 +82,33 @@
           "name": "대성산업",
           "code": "128820",
           "grp": "코스피",
-          "close": 3765,
-          "change_pct": 3.58,
+          "close": 3790,
+          "change_pct": 4.26,
           "volume_shown": 846816,
-          "amount_shown": 3188262240,
+          "amount_shown": 3167527486,
           "ratio": 4.0,
-          "integrated": false
-        },
-        {
-          "name": "삼화전기",
-          "code": "009470",
-          "grp": "코스피",
-          "close": 28450,
-          "change_pct": 24.24,
-          "volume_shown": 305597,
-          "amount_shown": 8694234650,
-          "ratio": 3.1,
           "integrated": false
         },
         {
           "name": "SK바이오팜",
           "code": "326030",
           "grp": "코스피",
-          "close": 97600,
-          "change_pct": 7.85,
-          "volume_shown": 916940,
-          "amount_shown": 89493344000,
-          "ratio": 2.9,
+          "close": 97500,
+          "change_pct": 7.73,
+          "volume_shown": 763716,
+          "amount_shown": 74237593500,
+          "ratio": 3.1,
+          "integrated": false
+        },
+        {
+          "name": "삼화전기",
+          "code": "009470",
+          "grp": "코스피",
+          "close": 28900,
+          "change_pct": 26.2,
+          "volume_shown": 305597,
+          "amount_shown": 8414566025,
+          "ratio": 3.1,
           "integrated": false
         },
         {
@@ -119,15 +117,15 @@
           "grp": "코스피",
           "close": 41500,
           "change_pct": 3.23,
-          "volume_shown": 34248,
-          "amount_shown": 1421292000,
+          "volume_shown": 26959,
+          "amount_shown": 1120480075,
           "ratio": 2.9,
           "integrated": false
         }
       ]
     },
     "kosdaq": {
-      "over20_count": 238,
+      "over20_count": 228,
       "threshold": 755,
       "items": [
         {
@@ -137,7 +135,7 @@
           "close": 4580,
           "change_pct": 29.93,
           "volume_shown": 629006,
-          "amount_shown": 2880847480,
+          "amount_shown": 2817968000,
           "ratio": 23.5,
           "integrated": false
         },
@@ -145,10 +143,10 @@
           "name": "스마트레이더시스템",
           "code": "424960",
           "grp": "코스닥",
-          "close": 2405,
-          "change_pct": 20.25,
+          "close": 2395,
+          "change_pct": 19.75,
           "volume_shown": 505285,
-          "amount_shown": 1215210425,
+          "amount_shown": 1224590849,
           "ratio": 23.3,
           "integrated": false
         },
@@ -156,10 +154,10 @@
           "name": "에스씨디",
           "code": "042110",
           "grp": "코스닥",
-          "close": 849,
-          "change_pct": -12.83,
+          "close": 856,
+          "change_pct": -12.11,
           "volume_shown": 1958957,
-          "amount_shown": 1663154493,
+          "amount_shown": 1629434948,
           "ratio": 18.5,
           "integrated": false
         },
@@ -167,10 +165,10 @@
           "name": "타임X AI",
           "code": "304840",
           "grp": "코스닥",
-          "close": 2060,
-          "change_pct": 8.36,
+          "close": 2050,
+          "change_pct": 7.84,
           "volume_shown": 10638544,
-          "amount_shown": 21915400640,
+          "amount_shown": 23159372781,
           "ratio": 14.7,
           "integrated": false
         },
@@ -180,8 +178,8 @@
           "grp": "코스닥",
           "close": 23650,
           "change_pct": 29.87,
-          "volume_shown": 6562726,
-          "amount_shown": 155208469900,
+          "volume_shown": 3084687,
+          "amount_shown": 68124042140,
           "ratio": 14.1,
           "integrated": false
         },
@@ -192,7 +190,7 @@
           "close": 5040,
           "change_pct": -5.97,
           "volume_shown": 1380402,
-          "amount_shown": 6957226080,
+          "amount_shown": 8111712640,
           "ratio": 14.0,
           "integrated": false
         },
@@ -200,10 +198,10 @@
           "name": "이스트소프트",
           "code": "047560",
           "grp": "코스닥",
-          "close": 7010,
-          "change_pct": 19.83,
+          "close": 7110,
+          "change_pct": 21.54,
           "volume_shown": 351837,
-          "amount_shown": 2466377370,
+          "amount_shown": 2443144590,
           "ratio": 9.8,
           "integrated": false
         },
@@ -211,10 +209,10 @@
           "name": "온코닉테라퓨틱스",
           "code": "476060",
           "grp": "코스닥",
-          "close": 13370,
-          "change_pct": 25.42,
-          "volume_shown": 4807772,
-          "amount_shown": 64279911640,
+          "close": 12050,
+          "change_pct": 13.04,
+          "volume_shown": 1585739,
+          "amount_shown": 20206094205,
           "ratio": 9.8,
           "integrated": false
         },
@@ -225,7 +223,7 @@
           "close": 4405,
           "change_pct": 29.94,
           "volume_shown": 6021746,
-          "amount_shown": 26525791130,
+          "amount_shown": 23692682484,
           "ratio": 9.7,
           "integrated": false
         },
@@ -233,10 +231,10 @@
           "name": "TPC로보틱스",
           "code": "048770",
           "grp": "코스닥",
-          "close": 4360,
-          "change_pct": 2.59,
+          "close": 4350,
+          "change_pct": 2.35,
           "volume_shown": 3786340,
-          "amount_shown": 16508442400,
+          "amount_shown": 16699461196,
           "ratio": 8.8,
           "integrated": false
         }
@@ -339,6 +337,12 @@
           "code": "281740",
           "grp": "코스닥",
           "ratio": 4.5
+        },
+        {
+          "name": "LB세미콘",
+          "code": "061970",
+          "grp": "코스닥",
+          "ratio": 4.3
         },
         {
           "name": "카나프테라퓨틱스",
@@ -451,12 +455,6 @@
         {
           "name": "쎄트렉아이",
           "code": "099320",
-          "grp": "코스닥",
-          "ratio": 2.6
-        },
-        {
-          "name": "동화기업",
-          "code": "025900",
           "grp": "코스닥",
           "ratio": 2.6
         },
@@ -623,20 +621,8 @@
           "ratio": 1.4
         },
         {
-          "name": "비츠로넥스텍",
-          "code": "488900",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
           "name": "삼천당제약",
           "code": "000250",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
-          "name": "LB세미콘",
-          "code": "061970",
           "grp": "코스닥",
           "ratio": 1.3
         },
@@ -1005,12 +991,6 @@
           "ratio": 1.8
         },
         {
-          "name": "휴온스글로벌",
-          "code": "084110",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
           "name": "삼천리",
           "code": "004690",
           "grp": "코스피",
@@ -1125,7 +1105,7 @@
     "available": true,
     "omit_reason": null,
     "session": "2026-11-27",
-    "age_days": 1,
+    "age_days": 4,
     "has_exchange_split": true,
     "nyse": {
       "over20_count": 1,
@@ -1168,7 +1148,7 @@
   },
   "notes": [
     "한국 거래량은 정규장+시간외+넥스트레이드 통합 기준이며, 통합 이력이 쌓이는 중이라 일부 종목은 정규장 기준 자동 적용(약 한 달 내 완전 전환). 스팩·거래대금 10억 미만 제외.",
-    "미국은 S&P500+나스닥100 대상.",
+    "미국은 S&P500+나스닥100 대상. 한국 데이터는 저장소 CSV 없이 공개 데이터셋만 사용했습니다(2거래일 이상 전 데이터일 수 있음).",
     "미국 종목의 거래소 표기는 실제 상장 거래소가 아니라 지수 구성 기준입니다(S&P500 편입=NYSE, 나스닥100 편입=NASDAQ으로 표시)."
   ]
 }
