@@ -1,243 +1,232 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T20:14:17+09:00",
+  "generated_at": "2026-12-31T05:14:40+09:00",
   "status": "ok",
   "errors": [],
   "kr": {
-    "date": "2026-12-11",
-    "integrated_count": 4157,
+    "date": "2026-12-30",
+    "integrated_count": 4152,
     "source": "repo+marcap",
     "repo_days_used": [
-      "2026-12-11"
+      "2026-12-30"
     ],
     "kospi": {
-      "over20_count": 118,
-      "threshold": 325,
+      "over20_count": 64,
+      "threshold": 180,
       "items": [
         {
-          "name": "서연이화",
-          "code": "200880",
+          "name": "에코프로머티",
+          "code": "450080",
           "grp": "코스피",
-          "close": 10140,
-          "change_pct": 8.8,
-          "volume_shown": 5056588,
-          "amount_shown": 51273802320,
-          "ratio": 35.6,
+          "close": 39700,
+          "change_pct": 17.98,
+          "volume_shown": 2903622,
+          "amount_shown": 115273793400,
+          "ratio": 12.5,
           "integrated": false
         },
         {
-          "name": "다스코",
-          "code": "058730",
+          "name": "노루홀딩스",
+          "code": "000320",
           "grp": "코스피",
-          "close": 2945,
-          "change_pct": 7.48,
-          "volume_shown": 7599249,
-          "amount_shown": 22379788305,
-          "ratio": 17.5,
+          "close": 16800,
+          "change_pct": 8.39,
+          "volume_shown": 129632,
+          "amount_shown": 2177817600,
+          "ratio": 8.0,
           "integrated": false
         },
         {
-          "name": "아시아나항공",
-          "code": "020560",
+          "name": "동부건설",
+          "code": "005960",
           "grp": "코스피",
-          "close": 8610,
-          "change_pct": -0.35,
-          "volume_shown": 1599182,
-          "amount_shown": 13768957020,
-          "ratio": 12.9,
+          "close": 7100,
+          "change_pct": 4.41,
+          "volume_shown": 559573,
+          "amount_shown": 3972968300,
+          "ratio": 5.9,
           "integrated": false
         },
         {
-          "name": "화신",
-          "code": "010690",
+          "name": "유니켐",
+          "code": "011330",
           "grp": "코스피",
-          "close": 6890,
-          "change_pct": 1.77,
-          "volume_shown": 2311789,
-          "amount_shown": 15928226210,
-          "ratio": 12.8,
-          "integrated": false
-        },
-        {
-          "name": "서연",
-          "code": "007860",
-          "grp": "코스피",
-          "close": 7150,
-          "change_pct": -4.54,
-          "volume_shown": 340627,
-          "amount_shown": 2435483050,
-          "ratio": 7.0,
-          "integrated": false
-        },
-        {
-          "name": "명신산업",
-          "code": "009900",
-          "grp": "코스피",
-          "close": 6870,
-          "change_pct": 2.84,
-          "volume_shown": 5890045,
-          "amount_shown": 40464609150,
-          "ratio": 6.7,
-          "integrated": false
-        },
-        {
-          "name": "KG모빌리티플랫폼",
-          "code": "381970",
-          "grp": "코스피",
-          "close": 5000,
-          "change_pct": -3.1,
-          "volume_shown": 267116,
-          "amount_shown": 1335580000,
-          "ratio": 6.3,
-          "integrated": false
-        },
-        {
-          "name": "SKC",
-          "code": "011790",
-          "grp": "코스피",
-          "close": 68000,
-          "change_pct": -7.48,
-          "volume_shown": 853834,
-          "amount_shown": 58060712000,
-          "ratio": 5.6,
-          "integrated": false
-        },
-        {
-          "name": "한화갤러리아",
-          "code": "452260",
-          "grp": "코스피",
-          "close": 2080,
-          "change_pct": 2.21,
-          "volume_shown": 2996307,
-          "amount_shown": 6232318560,
+          "close": 7280,
+          "change_pct": 10.81,
+          "volume_shown": 1254571,
+          "amount_shown": 9133276880,
           "ratio": 4.7,
           "integrated": false
         },
         {
-          "name": "SIMPAC",
-          "code": "009160",
+          "name": "유니온머티리얼",
+          "code": "047400",
           "grp": "코스피",
-          "close": 5710,
-          "change_pct": 0.53,
-          "volume_shown": 332768,
-          "amount_shown": 1900105280,
-          "ratio": 4.3,
+          "close": 4725,
+          "change_pct": -1.87,
+          "volume_shown": 1413755,
+          "amount_shown": 6679992375,
+          "ratio": 4.2,
+          "integrated": false
+        },
+        {
+          "name": "HD현대에너지솔루션",
+          "code": "322000",
+          "grp": "코스피",
+          "close": 112900,
+          "change_pct": 3.39,
+          "volume_shown": 814819,
+          "amount_shown": 91993065100,
+          "ratio": 4.1,
+          "integrated": false
+        },
+        {
+          "name": "MH머트리얼즈",
+          "code": "001080",
+          "grp": "코스피",
+          "close": 6930,
+          "change_pct": 10.35,
+          "volume_shown": 723820,
+          "amount_shown": 5016072600,
+          "ratio": 3.5,
+          "integrated": false
+        },
+        {
+          "name": "더블유게임즈",
+          "code": "192080",
+          "grp": "코스피",
+          "close": 55200,
+          "change_pct": -12.38,
+          "volume_shown": 228468,
+          "amount_shown": 12611433600,
+          "ratio": 3.4,
+          "integrated": false
+        },
+        {
+          "name": "삼성에피스홀딩스",
+          "code": "0126Z0",
+          "grp": "코스피",
+          "close": 490000,
+          "change_pct": 7.93,
+          "volume_shown": 399567,
+          "amount_shown": 195787830000,
+          "ratio": 3.3,
           "integrated": false
         }
       ]
     },
     "kosdaq": {
-      "over20_count": 161,
-      "threshold": 1685,
+      "over20_count": 163,
+      "threshold": 1105,
       "items": [
         {
-          "name": "TS트릴리온",
-          "code": "317240",
+          "name": "딥노이드",
+          "code": "315640",
           "grp": "코스닥",
-          "close": 4510,
-          "change_pct": 24.59,
-          "volume_shown": 1476343,
-          "amount_shown": 6658306930,
-          "ratio": 101.2,
+          "close": 2010,
+          "change_pct": 14.33,
+          "volume_shown": 3491955,
+          "amount_shown": 7018829550,
+          "ratio": 46.8,
           "integrated": false
         },
         {
-          "name": "유비벨록스",
-          "code": "089850",
+          "name": "셀바스헬스케어",
+          "code": "208370",
           "grp": "코스닥",
-          "close": 4665,
-          "change_pct": 11.47,
-          "volume_shown": 7983536,
-          "amount_shown": 37243195440,
-          "ratio": 94.3,
+          "close": 2655,
+          "change_pct": 12.74,
+          "volume_shown": 7791043,
+          "amount_shown": 20685219165,
+          "ratio": 39.3,
           "integrated": false
         },
         {
-          "name": "손오공",
-          "code": "066910",
+          "name": "삼진엘앤디",
+          "code": "054090",
           "grp": "코스닥",
-          "close": 1732,
-          "change_pct": 2.06,
-          "volume_shown": 3447878,
-          "amount_shown": 5971724696,
-          "ratio": 59.4,
+          "close": 650,
+          "change_pct": -5.93,
+          "volume_shown": 1543047,
+          "amount_shown": 1002980550,
+          "ratio": 28.3,
           "integrated": false
         },
         {
-          "name": "드림어스컴퍼니",
-          "code": "060570",
+          "name": "티사이언티픽",
+          "code": "057680",
           "grp": "코스닥",
-          "close": 4265,
-          "change_pct": 14.19,
-          "volume_shown": 263516,
-          "amount_shown": 1123895740,
-          "ratio": 55.1,
+          "close": 1730,
+          "change_pct": 16.5,
+          "volume_shown": 793108,
+          "amount_shown": 1372076840,
+          "ratio": 24.7,
           "integrated": false
         },
         {
-          "name": "제테마",
-          "code": "216080",
+          "name": "미래나노텍",
+          "code": "095500",
           "grp": "코스닥",
-          "close": 4805,
-          "change_pct": -27.64,
-          "volume_shown": 4493379,
-          "amount_shown": 21590686095,
-          "ratio": 47.0,
+          "close": 7110,
+          "change_pct": 17.91,
+          "volume_shown": 9814556,
+          "amount_shown": 69781493160,
+          "ratio": 24.2,
           "integrated": false
         },
         {
-          "name": "아셈스",
-          "code": "136410",
+          "name": "엠로",
+          "code": "058970",
           "grp": "코스닥",
-          "close": 3260,
-          "change_pct": 8.13,
-          "volume_shown": 319054,
-          "amount_shown": 1040116040,
-          "ratio": 27.8,
+          "close": 20650,
+          "change_pct": 23.65,
+          "volume_shown": 6597974,
+          "amount_shown": 136248163100,
+          "ratio": 17.4,
           "integrated": false
         },
         {
-          "name": "아이디스",
-          "code": "143160",
+          "name": "바이넥스",
+          "code": "053030",
           "grp": "코스닥",
-          "close": 14120,
-          "change_pct": 1.8,
-          "volume_shown": 181826,
-          "amount_shown": 2567383120,
-          "ratio": 23.7,
+          "close": 11490,
+          "change_pct": 29.98,
+          "volume_shown": 4455579,
+          "amount_shown": 51194602710,
+          "ratio": 17.2,
           "integrated": false
         },
         {
-          "name": "이스트에이드",
-          "code": "239340",
+          "name": "강원에너지",
+          "code": "114190",
           "grp": "코스닥",
-          "close": 3250,
-          "change_pct": 30.0,
-          "volume_shown": 317062,
-          "amount_shown": 1030451500,
-          "ratio": 21.2,
+          "close": 10490,
+          "change_pct": 29.99,
+          "volume_shown": 7949706,
+          "amount_shown": 83392415940,
+          "ratio": 16.2,
           "integrated": false
         },
         {
-          "name": "자이언트스텝",
-          "code": "289220",
+          "name": "씨엔알리서치",
+          "code": "359090",
           "grp": "코스닥",
-          "close": 2150,
-          "change_pct": 7.82,
-          "volume_shown": 11585063,
-          "amount_shown": 24907885450,
-          "ratio": 20.2,
+          "close": 4115,
+          "change_pct": 24.51,
+          "volume_shown": 681476,
+          "amount_shown": 2804273740,
+          "ratio": 13.0,
           "integrated": false
         },
         {
-          "name": "푸드나무",
-          "code": "290720",
+          "name": "YTN",
+          "code": "040300",
           "grp": "코스닥",
-          "close": 949,
-          "change_pct": 10.61,
-          "volume_shown": 4889522,
-          "amount_shown": 4640156378,
-          "ratio": 19.1,
+          "close": 2550,
+          "change_pct": 5.59,
+          "volume_shown": 811585,
+          "amount_shown": 2069541750,
+          "ratio": 12.6,
           "integrated": false
         }
       ]
@@ -245,980 +234,250 @@
     "streaks": {
       "2": [
         {
-          "name": "손오공",
-          "code": "066910",
+          "name": "삼진엘앤디",
+          "code": "054090",
           "grp": "코스닥",
-          "ratio": 59.4
+          "ratio": 28.3
         },
         {
-          "name": "NHN KCP",
-          "code": "060250",
+          "name": "바이넥스",
+          "code": "053030",
           "grp": "코스닥",
-          "ratio": 17.8
+          "ratio": 17.2
         },
         {
-          "name": "웰킵스하이텍",
-          "code": "043590",
-          "grp": "코스닥",
-          "ratio": 16.7
-        },
-        {
-          "name": "아시아나항공",
-          "code": "020560",
+          "name": "에코프로머티",
+          "code": "450080",
           "grp": "코스피",
-          "ratio": 12.9
+          "ratio": 12.5
         },
         {
-          "name": "케이엔알시스템",
-          "code": "199430",
+          "name": "네오사피엔스",
+          "code": "0161M0",
           "grp": "코스닥",
-          "ratio": 11.0
+          "ratio": 12.0
         },
         {
-          "name": "피델릭스",
-          "code": "032580",
-          "grp": "코스닥",
-          "ratio": 9.5
-        },
-        {
-          "name": "한국피아이엠",
-          "code": "448900",
-          "grp": "코스닥",
-          "ratio": 8.2
-        },
-        {
-          "name": "SV인베스트먼트",
-          "code": "289080",
-          "grp": "코스닥",
-          "ratio": 6.4
-        },
-        {
-          "name": "KG모빌리티플랫폼",
-          "code": "381970",
-          "grp": "코스피",
-          "ratio": 6.3
-        },
-        {
-          "name": "더핑크퐁컴퍼니",
-          "code": "403850",
-          "grp": "코스닥",
-          "ratio": 6.3
-        },
-        {
-          "name": "비에이치아이",
-          "code": "083650",
-          "grp": "코스닥",
-          "ratio": 5.8
-        },
-        {
-          "name": "하이젠알앤엠",
-          "code": "160190",
-          "grp": "코스닥",
-          "ratio": 5.7
-        },
-        {
-          "name": "SKC",
-          "code": "011790",
-          "grp": "코스피",
-          "ratio": 5.6
-        },
-        {
-          "name": "한라캐스트",
-          "code": "125490",
-          "grp": "코스닥",
-          "ratio": 5.0
-        },
-        {
-          "name": "테크윙",
-          "code": "089030",
-          "grp": "코스닥",
-          "ratio": 4.6
-        },
-        {
-          "name": "한국앤컴퍼니",
-          "code": "000240",
-          "grp": "코스피",
-          "ratio": 4.2
-        },
-        {
-          "name": "NH투자증권",
-          "code": "005940",
-          "grp": "코스피",
-          "ratio": 3.9
-        },
-        {
-          "name": "대신증권",
-          "code": "003540",
-          "grp": "코스피",
-          "ratio": 3.8
-        },
-        {
-          "name": "현대엘리베이터",
-          "code": "017800",
-          "grp": "코스피",
-          "ratio": 3.7
-        },
-        {
-          "name": "솔브레인",
-          "code": "357780",
-          "grp": "코스닥",
-          "ratio": 3.7
-        },
-        {
-          "name": "제일기획",
-          "code": "030000",
-          "grp": "코스피",
-          "ratio": 3.6
-        },
-        {
-          "name": "LS마린솔루션",
-          "code": "060370",
-          "grp": "코스닥",
-          "ratio": 3.3
-        },
-        {
-          "name": "스톤브릿지벤처스",
-          "code": "330730",
-          "grp": "코스닥",
-          "ratio": 2.9
-        },
-        {
-          "name": "더블유씨피",
-          "code": "393890",
-          "grp": "코스닥",
-          "ratio": 2.8
-        },
-        {
-          "name": "코리안리",
-          "code": "003690",
-          "grp": "코스피",
-          "ratio": 2.8
-        },
-        {
-          "name": "삼성카드",
-          "code": "029780",
-          "grp": "코스피",
-          "ratio": 2.7
-        },
-        {
-          "name": "한전기술",
-          "code": "052690",
-          "grp": "코스피",
-          "ratio": 2.6
-        },
-        {
-          "name": "한일시멘트",
-          "code": "300720",
-          "grp": "코스피",
-          "ratio": 2.6
-        },
-        {
-          "name": "헥토파이낸셜",
-          "code": "234340",
-          "grp": "코스닥",
-          "ratio": 2.6
-        },
-        {
-          "name": "ISC",
-          "code": "095340",
-          "grp": "코스닥",
-          "ratio": 2.5
-        },
-        {
-          "name": "피아이이",
-          "code": "452450",
-          "grp": "코스닥",
-          "ratio": 2.5
-        },
-        {
-          "name": "DB",
-          "code": "012030",
-          "grp": "코스피",
-          "ratio": 2.4
-        },
-        {
-          "name": "덴티움",
-          "code": "145720",
-          "grp": "코스피",
-          "ratio": 2.4
-        },
-        {
-          "name": "에스원",
-          "code": "012750",
-          "grp": "코스피",
-          "ratio": 2.4
-        },
-        {
-          "name": "쿠콘",
-          "code": "294570",
-          "grp": "코스닥",
-          "ratio": 2.3
-        },
-        {
-          "name": "쏠리드",
-          "code": "050890",
-          "grp": "코스닥",
-          "ratio": 2.2
-        },
-        {
-          "name": "기업은행",
-          "code": "024110",
-          "grp": "코스피",
-          "ratio": 2.2
-        },
-        {
-          "name": "한미반도체",
-          "code": "042700",
-          "grp": "코스피",
-          "ratio": 2.2
-        },
-        {
-          "name": "에스앤에스텍",
-          "code": "101490",
-          "grp": "코스닥",
-          "ratio": 2.1
-        },
-        {
-          "name": "리노공업",
-          "code": "058470",
-          "grp": "코스닥",
-          "ratio": 2.1
-        },
-        {
-          "name": "DB손해보험",
-          "code": "005830",
-          "grp": "코스피",
-          "ratio": 2.1
-        },
-        {
-          "name": "오파스넷",
-          "code": "173130",
-          "grp": "코스닥",
-          "ratio": 2.0
-        },
-        {
-          "name": "풍산",
-          "code": "103140",
-          "grp": "코스피",
-          "ratio": 2.0
-        },
-        {
-          "name": "현대차증권",
-          "code": "001500",
-          "grp": "코스피",
-          "ratio": 2.0
-        },
-        {
-          "name": "비엘팜텍",
-          "code": "065170",
-          "grp": "코스닥",
-          "ratio": 1.9
-        },
-        {
-          "name": "링크솔루션",
-          "code": "474650",
-          "grp": "코스닥",
-          "ratio": 1.9
-        },
-        {
-          "name": "대원미디어",
-          "code": "048910",
-          "grp": "코스닥",
-          "ratio": 1.9
-        },
-        {
-          "name": "시노펙스",
-          "code": "025320",
-          "grp": "코스닥",
-          "ratio": 1.9
-        },
-        {
-          "name": "쓰리빌리언",
-          "code": "394800",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
-          "name": "코스모화학",
-          "code": "005420",
-          "grp": "코스피",
-          "ratio": 1.8
-        },
-        {
-          "name": "한국가스공사",
-          "code": "036460",
-          "grp": "코스피",
-          "ratio": 1.8
-        },
-        {
-          "name": "코미코",
-          "code": "183300",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
-          "name": "티에스이",
-          "code": "131290",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
-          "name": "메지온",
-          "code": "140410",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
-          "name": "티씨케이",
-          "code": "064760",
-          "grp": "코스닥",
-          "ratio": 1.7
-        },
-        {
-          "name": "PS일렉트로닉스",
-          "code": "332570",
-          "grp": "코스닥",
-          "ratio": 1.7
-        },
-        {
-          "name": "이오테크닉스",
-          "code": "039030",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "아이쓰리시스템",
-          "code": "214430",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "이엔에프테크놀로지",
-          "code": "102710",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "대한광통신",
-          "code": "010170",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "다원넥스뷰",
-          "code": "323350",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "아이티센글로벌",
-          "code": "124500",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "양지사",
-          "code": "030960",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "한샘",
-          "code": "009240",
-          "grp": "코스피",
-          "ratio": 1.5
-        },
-        {
-          "name": "피에스케이",
-          "code": "319660",
-          "grp": "코스닥",
-          "ratio": 1.5
-        },
-        {
-          "name": "엔비알모션",
-          "code": "0004V0",
-          "grp": "코스닥",
-          "ratio": 1.5
-        },
-        {
-          "name": "롯데쇼핑",
-          "code": "023530",
-          "grp": "코스피",
-          "ratio": 1.5
-        },
-        {
-          "name": "JB금융지주",
-          "code": "175330",
-          "grp": "코스피",
-          "ratio": 1.5
-        },
-        {
-          "name": "SK네트웍스",
-          "code": "001740",
-          "grp": "코스피",
-          "ratio": 1.5
-        },
-        {
-          "name": "샘씨엔에스",
-          "code": "252990",
-          "grp": "코스닥",
-          "ratio": 1.5
-        },
-        {
-          "name": "한국금융지주",
-          "code": "071050",
-          "grp": "코스피",
-          "ratio": 1.4
-        },
-        {
-          "name": "미스토홀딩스",
-          "code": "081660",
-          "grp": "코스피",
-          "ratio": 1.4
-        },
-        {
-          "name": "카카오",
-          "code": "035720",
-          "grp": "코스피",
-          "ratio": 1.4
-        },
-        {
-          "name": "한솔아이원스",
-          "code": "114810",
-          "grp": "코스닥",
-          "ratio": 1.4
-        },
-        {
-          "name": "성일하이텍",
-          "code": "365340",
-          "grp": "코스닥",
-          "ratio": 1.4
-        },
-        {
-          "name": "지역난방공사",
-          "code": "071320",
-          "grp": "코스피",
-          "ratio": 1.4
-        },
-        {
-          "name": "하나금융지주",
-          "code": "086790",
-          "grp": "코스피",
-          "ratio": 1.4
-        },
-        {
-          "name": "아주IB투자",
-          "code": "027360",
-          "grp": "코스닥",
-          "ratio": 1.4
-        },
-        {
-          "name": "메쥬",
-          "code": "0088M0",
-          "grp": "코스닥",
-          "ratio": 1.4
-        },
-        {
-          "name": "삼아알미늄",
-          "code": "006110",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "파두",
-          "code": "440110",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
-          "name": "한전KPS",
-          "code": "051600",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "아모레퍼시픽홀딩스",
-          "code": "002790",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "아세아",
-          "code": "002030",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "듀켐바이오",
-          "code": "176750",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
-          "name": "SFA넥셀",
-          "code": "222080",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
-          "name": "대양전기공업",
-          "code": "108380",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
-          "name": "HD한국조선해양",
-          "code": "009540",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "다우기술",
-          "code": "023590",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "한화비전",
-          "code": "489790",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "우리기술투자",
-          "code": "041190",
-          "grp": "코스닥",
-          "ratio": 1.3
-        },
-        {
-          "name": "LG이노텍",
-          "code": "011070",
-          "grp": "코스피",
-          "ratio": 1.2
-        },
-        {
-          "name": "엠플러스",
-          "code": "259630",
-          "grp": "코스닥",
-          "ratio": 1.2
-        },
-        {
-          "name": "제닉스로보틱스",
-          "code": "381620",
-          "grp": "코스닥",
-          "ratio": 1.2
-        },
-        {
-          "name": "이녹스첨단소재",
-          "code": "272290",
-          "grp": "코스닥",
-          "ratio": 1.2
-        },
-        {
-          "name": "씨어스",
-          "code": "458870",
-          "grp": "코스닥",
-          "ratio": 1.2
-        },
-        {
-          "name": "성광벤드",
-          "code": "014620",
-          "grp": "코스닥",
-          "ratio": 1.2
-        },
-        {
-          "name": "동아제약",
-          "code": "000640",
-          "grp": "코스피",
-          "ratio": 1.2
-        },
-        {
-          "name": "가온전선",
-          "code": "000500",
-          "grp": "코스피",
-          "ratio": 1.2
-        },
-        {
-          "name": "동진쎄미켐",
-          "code": "005290",
-          "grp": "코스닥",
-          "ratio": 1.2
-        }
-      ],
-      "3": [
-        {
-          "name": "아이디스",
-          "code": "143160",
-          "grp": "코스닥",
-          "ratio": 23.7
-        },
-        {
-          "name": "이스트에이드",
-          "code": "239340",
-          "grp": "코스닥",
-          "ratio": 21.2
-        },
-        {
-          "name": "자이언트스텝",
-          "code": "289220",
-          "grp": "코스닥",
-          "ratio": 20.2
-        },
-        {
-          "name": "화신정공",
-          "code": "126640",
-          "grp": "코스닥",
-          "ratio": 17.0
-        },
-        {
-          "name": "화신",
-          "code": "010690",
-          "grp": "코스피",
-          "ratio": 12.8
-        },
-        {
-          "name": "CG인바이츠",
-          "code": "083790",
-          "grp": "코스닥",
-          "ratio": 11.0
-        },
-        {
-          "name": "알에스오토메이션",
-          "code": "140670",
-          "grp": "코스닥",
-          "ratio": 10.2
-        },
-        {
-          "name": "나우로보틱스",
-          "code": "459510",
-          "grp": "코스닥",
-          "ratio": 7.3
-        },
-        {
-          "name": "코난테크놀로지",
-          "code": "402030",
-          "grp": "코스닥",
-          "ratio": 7.1
-        },
-        {
-          "name": "네오오토",
-          "code": "212560",
-          "grp": "코스닥",
-          "ratio": 6.6
-        },
-        {
-          "name": "뉴로메카",
-          "code": "348340",
+          "name": "제넥신",
+          "code": "095700",
           "grp": "코스닥",
           "ratio": 6.0
         },
         {
-          "name": "티엑스알로보틱스",
-          "code": "484810",
+          "name": "비아이매트릭스",
+          "code": "413640",
           "grp": "코스닥",
-          "ratio": 5.2
+          "ratio": 6.0
         },
         {
-          "name": "성우하이텍",
-          "code": "015750",
+          "name": "에이텀",
+          "code": "355690",
           "grp": "코스닥",
-          "ratio": 4.6
+          "ratio": 5.9
         },
         {
-          "name": "에브리봇",
-          "code": "270660",
+          "name": "쎄니트",
+          "code": "037760",
           "grp": "코스닥",
-          "ratio": 4.4
+          "ratio": 4.7
         },
         {
-          "name": "현대약품",
-          "code": "004310",
+          "name": "서진시스템",
+          "code": "178320",
+          "grp": "코스닥",
+          "ratio": 4.5
+        },
+        {
+          "name": "광진실업",
+          "code": "026910",
+          "grp": "코스닥",
+          "ratio": 4.2
+        },
+        {
+          "name": "HD현대에너지솔루션",
+          "code": "322000",
           "grp": "코스피",
-          "ratio": 3.7
+          "ratio": 4.1
         },
         {
-          "name": "코오롱티슈진",
-          "code": "950160",
+          "name": "뷰노",
+          "code": "338220",
           "grp": "코스닥",
-          "ratio": 3.4
+          "ratio": 4.0
         },
         {
-          "name": "에스비비테크",
-          "code": "389500",
+          "name": "지엔씨에너지",
+          "code": "119850",
           "grp": "코스닥",
           "ratio": 2.8
         },
         {
-          "name": "빅웨이브로보틱스",
-          "code": "0035S0",
+          "name": "에코앤드림",
+          "code": "101360",
+          "grp": "코스닥",
+          "ratio": 2.8
+        },
+        {
+          "name": "케어젠",
+          "code": "214370",
           "grp": "코스닥",
           "ratio": 2.7
         },
         {
-          "name": "티로보틱스",
-          "code": "117730",
+          "name": "에코프로비엠",
+          "code": "247540",
           "grp": "코스닥",
           "ratio": 2.7
         },
         {
-          "name": "씨메스로보틱스",
-          "code": "475400",
+          "name": "천보",
+          "code": "278280",
+          "grp": "코스닥",
+          "ratio": 2.7
+        },
+        {
+          "name": "에코프로",
+          "code": "086520",
+          "grp": "코스닥",
+          "ratio": 2.5
+        },
+        {
+          "name": "THE E&M",
+          "code": "089230",
           "grp": "코스닥",
           "ratio": 2.4
         },
         {
-          "name": "메가스터디교육",
-          "code": "215200",
+          "name": "금호건설",
+          "code": "002990",
+          "grp": "코스피",
+          "ratio": 2.3
+        },
+        {
+          "name": "쏘닉스",
+          "code": "088280",
+          "grp": "코스닥",
+          "ratio": 2.3
+        },
+        {
+          "name": "덕산넵코어스",
+          "code": "266690",
+          "grp": "코스닥",
+          "ratio": 2.3
+        },
+        {
+          "name": "니어스랩",
+          "code": "417030",
+          "grp": "코스닥",
+          "ratio": 2.3
+        },
+        {
+          "name": "넥스아이",
+          "code": "493410",
           "grp": "코스닥",
           "ratio": 2.1
         },
         {
-          "name": "현대모비스",
-          "code": "012330",
+          "name": "파미셀",
+          "code": "005690",
           "grp": "코스피",
-          "ratio": 2.0
+          "ratio": 2.1
         },
         {
-          "name": "해성옵틱스",
-          "code": "076610",
+          "name": "아리바이오랩",
+          "code": "261780",
           "grp": "코스닥",
           "ratio": 2.0
         },
         {
-          "name": "HL만도",
-          "code": "204320",
+          "name": "대주전자재료",
+          "code": "078600",
+          "grp": "코스닥",
+          "ratio": 1.9
+        },
+        {
+          "name": "에이유브랜즈",
+          "code": "481070",
+          "grp": "코스닥",
+          "ratio": 1.9
+        },
+        {
+          "name": "다우데이타",
+          "code": "032190",
+          "grp": "코스닥",
+          "ratio": 1.9
+        },
+        {
+          "name": "SK이터닉스",
+          "code": "475150",
+          "grp": "코스피",
+          "ratio": 1.9
+        },
+        {
+          "name": "덕산테코피아",
+          "code": "317330",
+          "grp": "코스닥",
+          "ratio": 1.8
+        },
+        {
+          "name": "썸에이지",
+          "code": "208640",
+          "grp": "코스닥",
+          "ratio": 1.8
+        },
+        {
+          "name": "한화솔루션",
+          "code": "009830",
           "grp": "코스피",
           "ratio": 1.8
         },
         {
-          "name": "신한지주",
-          "code": "055550",
+          "name": "한화시스템",
+          "code": "272210",
+          "grp": "코스피",
+          "ratio": 1.7
+        },
+        {
+          "name": "이뮨온시아",
+          "code": "424870",
+          "grp": "코스닥",
+          "ratio": 1.7
+        },
+        {
+          "name": "신성이엔지",
+          "code": "011930",
           "grp": "코스피",
           "ratio": 1.6
         },
         {
-          "name": "이랜시스",
-          "code": "264850",
+          "name": "디티에스",
+          "code": "0015M0",
           "grp": "코스닥",
           "ratio": 1.6
         },
         {
-          "name": "삼현",
-          "code": "437730",
+          "name": "타이거일렉",
+          "code": "219130",
+          "grp": "코스닥",
+          "ratio": 1.6
+        },
+        {
+          "name": "아모그린텍",
+          "code": "125210",
+          "grp": "코스닥",
+          "ratio": 1.6
+        },
+        {
+          "name": "지에프아이",
+          "code": "493330",
           "grp": "코스닥",
           "ratio": 1.5
         },
         {
-          "name": "롯데렌탈",
-          "code": "089860",
-          "grp": "코스피",
+          "name": "스피어",
+          "code": "347700",
+          "grp": "코스닥",
           "ratio": 1.4
-        },
-        {
-          "name": "깨끗한나라",
-          "code": "004540",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "우림피티에스",
-          "code": "101170",
-          "grp": "코스닥",
-          "ratio": 1.3
-        }
-      ],
-      "4plus": [
-        {
-          "name": "TS트릴리온",
-          "code": "317240",
-          "grp": "코스닥",
-          "ratio": 101.2
-        },
-        {
-          "name": "유비벨록스",
-          "code": "089850",
-          "grp": "코스닥",
-          "ratio": 94.3
-        },
-        {
-          "name": "제이엘케이",
-          "code": "322510",
-          "grp": "코스닥",
-          "ratio": 15.4
-        },
-        {
-          "name": "솔트룩스",
-          "code": "304100",
-          "grp": "코스닥",
-          "ratio": 14.8
-        },
-        {
-          "name": "버넥트",
-          "code": "438700",
-          "grp": "코스닥",
-          "ratio": 8.7
-        },
-        {
-          "name": "엠로",
-          "code": "058970",
-          "grp": "코스닥",
-          "ratio": 5.9
-        },
-        {
-          "name": "한국정보통신",
-          "code": "025770",
-          "grp": "코스닥",
-          "ratio": 5.9
-        },
-        {
-          "name": "소프트캠프",
-          "code": "258790",
-          "grp": "코스닥",
-          "ratio": 5.7
-        },
-        {
-          "name": "휴네시온",
-          "code": "290270",
-          "grp": "코스닥",
-          "ratio": 4.3
-        },
-        {
-          "name": "아크릴",
-          "code": "0007C0",
-          "grp": "코스닥",
-          "ratio": 3.7
-        },
-        {
-          "name": "코리아에프티",
-          "code": "123410",
-          "grp": "코스닥",
-          "ratio": 3.6
-        },
-        {
-          "name": "신한알파리츠",
-          "code": "293940",
-          "grp": "코스피",
-          "ratio": 3.5
-        },
-        {
-          "name": "디앤디플랫폼리츠",
-          "code": "377190",
-          "grp": "코스피",
-          "ratio": 3.0
-        },
-        {
-          "name": "이리츠코크렙",
-          "code": "088260",
-          "grp": "코스피",
-          "ratio": 3.0
-        },
-        {
-          "name": "MSDI",
-          "code": "123010",
-          "grp": "코스닥",
-          "ratio": 2.6
-        },
-        {
-          "name": "현대제철",
-          "code": "004020",
-          "grp": "코스피",
-          "ratio": 2.6
-        },
-        {
-          "name": "현대위아",
-          "code": "011210",
-          "grp": "코스피",
-          "ratio": 2.4
-        },
-        {
-          "name": "에스넷",
-          "code": "038680",
-          "grp": "코스닥",
-          "ratio": 2.4
-        },
-        {
-          "name": "KB발해인프라",
-          "code": "415640",
-          "grp": "코스피",
-          "ratio": 2.4
-        },
-        {
-          "name": "한국전자인증",
-          "code": "041460",
-          "grp": "코스닥",
-          "ratio": 2.1
-        },
-        {
-          "name": "디아이씨",
-          "code": "092200",
-          "grp": "코스피",
-          "ratio": 2.1
-        },
-        {
-          "name": "아이티센엔텍",
-          "code": "010280",
-          "grp": "코스닥",
-          "ratio": 2.0
-        },
-        {
-          "name": "아이티센씨티에스",
-          "code": "031820",
-          "grp": "코스피",
-          "ratio": 1.9
-        },
-        {
-          "name": "신세계 I&C",
-          "code": "035510",
-          "grp": "코스피",
-          "ratio": 1.9
-        },
-        {
-          "name": "슈어소프트테크",
-          "code": "298830",
-          "grp": "코스닥",
-          "ratio": 1.9
-        },
-        {
-          "name": "SK리츠",
-          "code": "395400",
-          "grp": "코스피",
-          "ratio": 1.8
-        },
-        {
-          "name": "다산네트웍스",
-          "code": "039560",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
-          "name": "레이크머티리얼즈",
-          "code": "281740",
-          "grp": "코스닥",
-          "ratio": 1.8
-        },
-        {
-          "name": "BGF",
-          "code": "027410",
-          "grp": "코스피",
-          "ratio": 1.7
-        },
-        {
-          "name": "에스피지",
-          "code": "058610",
-          "grp": "코스닥",
-          "ratio": 1.7
-        },
-        {
-          "name": "나이스정보통신",
-          "code": "036800",
-          "grp": "코스닥",
-          "ratio": 1.6
-        },
-        {
-          "name": "삼양홀딩스",
-          "code": "000070",
-          "grp": "코스피",
-          "ratio": 1.5
         },
         {
           "name": "링네트",
@@ -1227,82 +486,362 @@
           "ratio": 1.4
         },
         {
-          "name": "플리토",
-          "code": "300080",
-          "grp": "코스닥",
-          "ratio": 1.4
-        },
-        {
-          "name": "우리금융지주",
-          "code": "316140",
+          "name": "포스코퓨처엠",
+          "code": "003670",
           "grp": "코스피",
           "ratio": 1.4
         },
         {
-          "name": "디앤디파마텍",
-          "code": "347850",
+          "name": "클로봇",
+          "code": "466100",
           "grp": "코스닥",
           "ratio": 1.4
         },
         {
-          "name": "신성델타테크",
-          "code": "065350",
+          "name": "테스",
+          "code": "095610",
+          "grp": "코스닥",
+          "ratio": 1.4
+        },
+        {
+          "name": "지투지바이오",
+          "code": "456160",
           "grp": "코스닥",
           "ratio": 1.3
         },
         {
-          "name": "풍산홀딩스",
-          "code": "005810",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "녹십자홀딩스",
-          "code": "005250",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "HD현대",
-          "code": "267250",
-          "grp": "코스피",
-          "ratio": 1.3
-        },
-        {
-          "name": "에스투더블유",
-          "code": "488280",
+          "name": "매커스",
+          "code": "093520",
           "grp": "코스닥",
           "ratio": 1.3
         },
         {
-          "name": "삼성에스디에스",
-          "code": "018260",
-          "grp": "코스피",
+          "name": "앱클론",
+          "code": "174900",
+          "grp": "코스닥",
           "ratio": 1.3
         },
         {
-          "name": "한농화성",
-          "code": "011500",
-          "grp": "코스피",
+          "name": "쎄트렉아이",
+          "code": "099320",
+          "grp": "코스닥",
           "ratio": 1.3
         },
         {
-          "name": "코오롱",
-          "code": "002020",
-          "grp": "코스피",
+          "name": "나라스페이스테크놀로지",
+          "code": "478340",
+          "grp": "코스닥",
           "ratio": 1.3
         },
         {
-          "name": "F&F홀딩스",
-          "code": "007700",
-          "grp": "코스피",
+          "name": "알테오젠",
+          "code": "196170",
+          "grp": "코스닥",
           "ratio": 1.2
         },
         {
-          "name": "에치에프알",
-          "code": "230240",
+          "name": "상신이디피",
+          "code": "091580",
           "grp": "코스닥",
           "ratio": 1.2
+        },
+        {
+          "name": "스트라드비젼",
+          "code": "475040",
+          "grp": "코스닥",
+          "ratio": 1.2
+        }
+      ],
+      "3": [
+        {
+          "name": "셀바스헬스케어",
+          "code": "208370",
+          "grp": "코스닥",
+          "ratio": 39.3
+        },
+        {
+          "name": "미래나노텍",
+          "code": "095500",
+          "grp": "코스닥",
+          "ratio": 24.2
+        },
+        {
+          "name": "켐트로스",
+          "code": "220260",
+          "grp": "코스닥",
+          "ratio": 7.8
+        },
+        {
+          "name": "파라택시스이더리움",
+          "code": "290560",
+          "grp": "코스닥",
+          "ratio": 6.6
+        },
+        {
+          "name": "페스카로",
+          "code": "0015S0",
+          "grp": "코스닥",
+          "ratio": 5.7
+        },
+        {
+          "name": "아크릴",
+          "code": "0007C0",
+          "grp": "코스닥",
+          "ratio": 4.5
+        },
+        {
+          "name": "드림씨아이에스",
+          "code": "223250",
+          "grp": "코스닥",
+          "ratio": 4.3
+        },
+        {
+          "name": "메쥬",
+          "code": "0088M0",
+          "grp": "코스닥",
+          "ratio": 4.2
+        },
+        {
+          "name": "삼천당제약",
+          "code": "000250",
+          "grp": "코스닥",
+          "ratio": 3.4
+        },
+        {
+          "name": "뉴로핏",
+          "code": "380550",
+          "grp": "코스닥",
+          "ratio": 3.4
+        },
+        {
+          "name": "포스코엠텍",
+          "code": "009520",
+          "grp": "코스닥",
+          "ratio": 3.3
+        },
+        {
+          "name": "에코프로에이치엔",
+          "code": "383310",
+          "grp": "코스닥",
+          "ratio": 3.2
+        },
+        {
+          "name": "파로스아이바이오",
+          "code": "388870",
+          "grp": "코스닥",
+          "ratio": 3.0
+        },
+        {
+          "name": "노타",
+          "code": "486990",
+          "grp": "코스닥",
+          "ratio": 3.0
+        },
+        {
+          "name": "엠에스바이오",
+          "code": "0013Y0",
+          "grp": "코스닥",
+          "ratio": 2.5
+        },
+        {
+          "name": "현우산업",
+          "code": "092300",
+          "grp": "코스닥",
+          "ratio": 2.3
+        },
+        {
+          "name": "금호석유화학",
+          "code": "011780",
+          "grp": "코스피",
+          "ratio": 2.2
+        },
+        {
+          "name": "엘티씨",
+          "code": "170920",
+          "grp": "코스닥",
+          "ratio": 2.1
+        },
+        {
+          "name": "큐리옥스바이오시스템즈",
+          "code": "445680",
+          "grp": "코스닥",
+          "ratio": 1.8
+        },
+        {
+          "name": "블루엠텍",
+          "code": "439580",
+          "grp": "코스닥",
+          "ratio": 1.8
+        },
+        {
+          "name": "동운아나텍",
+          "code": "094170",
+          "grp": "코스닥",
+          "ratio": 1.7
+        },
+        {
+          "name": "흥아해운",
+          "code": "003280",
+          "grp": "코스피",
+          "ratio": 1.6
+        },
+        {
+          "name": "HEM파마",
+          "code": "376270",
+          "grp": "코스닥",
+          "ratio": 1.6
+        },
+        {
+          "name": "큐리오시스",
+          "code": "494120",
+          "grp": "코스닥",
+          "ratio": 1.4
+        },
+        {
+          "name": "알멕",
+          "code": "354320",
+          "grp": "코스닥",
+          "ratio": 1.4
+        },
+        {
+          "name": "OCI홀딩스",
+          "code": "010060",
+          "grp": "코스피",
+          "ratio": 1.3
+        },
+        {
+          "name": "안랩",
+          "code": "053800",
+          "grp": "코스닥",
+          "ratio": 1.3
+        }
+      ],
+      "4plus": [
+        {
+          "name": "강원에너지",
+          "code": "114190",
+          "grp": "코스닥",
+          "ratio": 16.2
+        },
+        {
+          "name": "씨엔알리서치",
+          "code": "359090",
+          "grp": "코스닥",
+          "ratio": 13.0
+        },
+        {
+          "name": "파이온엑스",
+          "code": "900100",
+          "grp": "코스닥",
+          "ratio": 5.7
+        },
+        {
+          "name": "바이오톡스텍",
+          "code": "086040",
+          "grp": "코스닥",
+          "ratio": 4.4
+        },
+        {
+          "name": "유니온머티리얼",
+          "code": "047400",
+          "grp": "코스피",
+          "ratio": 4.2
+        },
+        {
+          "name": "소마젠",
+          "code": "950200",
+          "grp": "코스닥",
+          "ratio": 3.6
+        },
+        {
+          "name": "MH머트리얼즈",
+          "code": "001080",
+          "grp": "코스피",
+          "ratio": 3.5
+        },
+        {
+          "name": "삼성에피스홀딩스",
+          "code": "0126Z0",
+          "grp": "코스피",
+          "ratio": 3.3
+        },
+        {
+          "name": "나인테크",
+          "code": "267320",
+          "grp": "코스닥",
+          "ratio": 3.2
+        },
+        {
+          "name": "뉴온",
+          "code": "123840",
+          "grp": "코스닥",
+          "ratio": 2.9
+        },
+        {
+          "name": "비에이치",
+          "code": "090460",
+          "grp": "코스피",
+          "ratio": 2.8
+        },
+        {
+          "name": "메디아나",
+          "code": "041920",
+          "grp": "코스닥",
+          "ratio": 2.4
+        },
+        {
+          "name": "비투엔",
+          "code": "307870",
+          "grp": "코스닥",
+          "ratio": 2.3
+        },
+        {
+          "name": "BGF",
+          "code": "027410",
+          "grp": "코스피",
+          "ratio": 2.1
+        },
+        {
+          "name": "DSC인베스트먼트",
+          "code": "241520",
+          "grp": "코스닥",
+          "ratio": 1.9
+        },
+        {
+          "name": "노바텍",
+          "code": "285490",
+          "grp": "코스닥",
+          "ratio": 1.5
+        },
+        {
+          "name": "한텍",
+          "code": "098070",
+          "grp": "코스닥",
+          "ratio": 1.5
+        },
+        {
+          "name": "LS에코에너지",
+          "code": "229640",
+          "grp": "코스피",
+          "ratio": 1.3
+        },
+        {
+          "name": "더블유씨피",
+          "code": "393890",
+          "grp": "코스닥",
+          "ratio": 1.3
+        },
+        {
+          "name": "오이솔루션",
+          "code": "138080",
+          "grp": "코스닥",
+          "ratio": 1.3
+        },
+        {
+          "name": "현대비앤지스틸",
+          "code": "004560",
+          "grp": "코스피",
+          "ratio": 1.3
         }
       ]
     }
@@ -1310,846 +849,76 @@
   "us": {
     "available": true,
     "omit_reason": null,
-    "session": "2026-12-11",
-    "age_days": 1,
-    "has_exchange_split": true,
-    "nyse": {
-      "over20_count": 163,
-      "threshold": 140,
-      "items": [
-        {
-          "name": "Huntington Bancshares",
-          "ticker": "HBAN",
-          "exchange": "NYSE",
-          "close": 12.64,
-          "change_pct": -6.65,
-          "volume": 117440400,
-          "ratio": 6.0,
-          "streak": 4
-        },
-        {
-          "name": "Royal Caribbean Group",
-          "ticker": "RCL",
-          "exchange": "NYSE",
-          "close": 330.94,
-          "change_pct": 1.37,
-          "volume": 8145300,
-          "ratio": 5.3,
-          "streak": 1
-        },
-        {
-          "name": "Marathon Petroleum",
-          "ticker": "MPC",
-          "exchange": "NYSE",
-          "close": 347.71,
-          "change_pct": -2.94,
-          "volume": 11392700,
-          "ratio": 5.0,
-          "streak": 1
-        },
-        {
-          "name": "Principal Financial Group",
-          "ticker": "PFG",
-          "exchange": "NYSE",
-          "close": 89.64,
-          "change_pct": -8.63,
-          "volume": 5497800,
-          "ratio": 4.7,
-          "streak": 3
-        },
-        {
-          "name": "Ciena",
-          "ticker": "CIEN",
-          "exchange": "NYSE",
-          "close": 243.01,
-          "change_pct": 4.04,
-          "volume": 9774500,
-          "ratio": 3.3,
-          "streak": 2
-        },
-        {
-          "name": "Phillips 66",
-          "ticker": "PSX",
-          "exchange": "NYSE",
-          "close": 236.42,
-          "change_pct": -3.91,
-          "volume": 10232600,
-          "ratio": 3.2,
-          "streak": 1
-        },
-        {
-          "name": "Carrier Global",
-          "ticker": "CARR",
-          "exchange": "NYSE",
-          "close": 50.17,
-          "change_pct": -2.01,
-          "volume": 20103700,
-          "ratio": 3.0,
-          "streak": 1
-        },
-        {
-          "name": "AutoZone",
-          "ticker": "AZO",
-          "exchange": "NYSE",
-          "close": 3165.59,
-          "change_pct": 0.11,
-          "volume": 497800,
-          "ratio": 2.6,
-          "streak": 5
-        },
-        {
-          "name": "CF Industries",
-          "ticker": "CF",
-          "exchange": "NYSE",
-          "close": 107.03,
-          "change_pct": -7.39,
-          "volume": 4301100,
-          "ratio": 2.5,
-          "streak": 2
-        }
-      ]
-    },
-    "nasdaq": {
-      "over20_count": 26,
+    "session": "2026-12-28",
+    "age_days": 3,
+    "has_exchange_split": false,
+    "nyse": null,
+    "nasdaq": null,
+    "all": {
+      "over20_count": 5,
       "threshold": 20,
       "items": [
         {
-          "name": "Shopify",
-          "ticker": "SHOP",
-          "exchange": "NASDAQ",
-          "close": 161.28,
-          "change_pct": 10.31,
-          "volume": 87851700,
-          "ratio": 11.4,
-          "streak": 3
-        },
-        {
-          "name": "Ferrovial",
-          "ticker": "FER",
-          "exchange": "NASDAQ",
-          "close": 60.77,
-          "change_pct": 2.95,
-          "volume": 31781300,
-          "ratio": 10.3,
-          "streak": 2
-        },
-        {
-          "name": "Honeywell Aerospace",
-          "ticker": "HONA",
-          "exchange": "NASDAQ",
-          "close": 162.01,
-          "change_pct": -0.98,
-          "volume": 14708500,
-          "ratio": 5.1,
-          "streak": 3
-        },
-        {
-          "name": "Datadog",
-          "ticker": "DDOG",
-          "exchange": "NASDAQ",
-          "close": 165.35,
-          "change_pct": -5.19,
-          "volume": 18722000,
-          "ratio": 3.7,
-          "streak": 1
-        },
-        {
-          "name": "NXP Semiconductors",
-          "ticker": "NXPI",
-          "exchange": "NASDAQ",
-          "close": 252.0,
-          "change_pct": 0.29,
-          "volume": 12338700,
-          "ratio": 2.5,
-          "streak": 1
-        },
-        {
-          "name": "SpaceX",
-          "ticker": "SPCX",
-          "exchange": "NASDAQ",
-          "close": 144.76,
-          "change_pct": 3.98,
-          "volume": 220444400,
-          "ratio": 2.4,
-          "streak": 1
-        },
-        {
-          "name": "Diamondback Energy",
-          "ticker": "FANG",
-          "exchange": "NASDAQ",
-          "close": 170.04,
-          "change_pct": -5.8,
-          "volume": 4710000,
-          "ratio": 2.3,
-          "streak": 2
-        },
-        {
-          "name": "Constellation Energy",
-          "ticker": "CEG",
-          "exchange": "NASDAQ",
-          "close": 225.93,
-          "change_pct": -3.1,
-          "volume": 7044600,
-          "ratio": 2.0,
-          "streak": 2
-        },
-        {
-          "name": "T-Mobile US",
-          "ticker": "TMUS",
-          "exchange": "NASDAQ",
-          "close": 158.27,
-          "change_pct": -1.96,
-          "volume": 9246900,
-          "ratio": 2.0,
-          "streak": 1
-        },
-        {
-          "name": "Broadcom",
-          "ticker": "AVGO",
-          "exchange": "NASDAQ",
-          "close": 350.8,
-          "change_pct": 8.72,
-          "volume": 59564400,
-          "ratio": 1.9,
-          "streak": 3
-        },
-        {
-          "name": "Adobe Inc.",
-          "ticker": "ADBE",
-          "exchange": "NASDAQ",
-          "close": 207.89,
-          "change_pct": 1.9,
-          "volume": 9043300,
-          "ratio": 1.8,
-          "streak": 3
-        },
-        {
-          "name": "Baker Hughes",
-          "ticker": "BKR",
-          "exchange": "NASDAQ",
-          "close": 46.39,
-          "change_pct": -0.71,
-          "volume": 12191300,
+          "name": "Tapestry, Inc.",
+          "ticker": "TPR",
+          "exchange": "NYSE",
+          "close": 130.84,
+          "change_pct": 0.75,
+          "volume": 4406900,
           "ratio": 1.7,
-          "streak": 2
+          "streak": 1
         },
         {
-          "name": "CSX Corporation",
-          "ticker": "CSX",
-          "exchange": "NASDAQ",
-          "close": 48.37,
-          "change_pct": 0.33,
-          "volume": 16663500,
-          "ratio": 1.7,
-          "streak": 3
-        },
-        {
-          "name": "Netflix",
-          "ticker": "NFLX",
-          "exchange": "NASDAQ",
-          "close": 61.89,
-          "change_pct": 3.17,
-          "volume": 60746100,
+          "name": "Align Technology",
+          "ticker": "ALGN",
+          "exchange": "NYSE",
+          "close": 145.93,
+          "change_pct": -0.88,
+          "volume": 1155100,
           "ratio": 1.6,
           "streak": 1
         },
         {
-          "name": "Marriott International",
-          "ticker": "MAR",
-          "exchange": "NASDAQ",
-          "close": 417.82,
-          "change_pct": -0.82,
-          "volume": 2185500,
-          "ratio": 1.5,
-          "streak": 1
-        },
-        {
-          "name": "Meta Platforms",
-          "ticker": "META",
-          "exchange": "NASDAQ",
-          "close": 687.34,
-          "change_pct": 5.85,
-          "volume": 22256400,
-          "ratio": 1.5,
-          "streak": 1
-        },
-        {
-          "name": "Booking Holdings",
-          "ticker": "BKNG",
-          "exchange": "NASDAQ",
-          "close": 155.47,
-          "change_pct": 2.57,
-          "volume": 9307800,
-          "ratio": 1.5,
-          "streak": 1
-        },
-        {
-          "name": "Intuitive Surgical",
-          "ticker": "ISRG",
-          "exchange": "NASDAQ",
-          "close": 402.67,
-          "change_pct": 1.78,
-          "volume": 3021100,
-          "ratio": 1.5,
-          "streak": 1
-        },
-        {
-          "name": "Fastenal",
-          "ticker": "FAST",
-          "exchange": "NASDAQ",
-          "close": 52.41,
-          "change_pct": 1.39,
-          "volume": 9492400,
+          "name": "Constellation Brands",
+          "ticker": "STZ",
+          "exchange": "NYSE",
+          "close": 130.92,
+          "change_pct": -2.22,
+          "volume": 2615900,
           "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "PDD Holdings",
-          "ticker": "PDD",
-          "exchange": "NASDAQ",
-          "close": 91.52,
-          "change_pct": 4.64,
-          "volume": 12590100,
+          "name": "Agilent Technologies",
+          "ticker": "A",
+          "exchange": "NYSE",
+          "close": 184.84,
+          "change_pct": -0.28,
+          "volume": 2238300,
           "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "Synopsys",
-          "ticker": "SNPS",
-          "exchange": "NASDAQ",
-          "close": 435.0,
-          "change_pct": -1.67,
-          "volume": 2622400,
+          "name": "Norwegian Cruise Line Holdings",
+          "ticker": "NCLH",
+          "exchange": "NYSE",
+          "close": 17.9,
+          "change_pct": -2.98,
+          "volume": 20561200,
           "ratio": 1.4,
-          "streak": 6
-        },
-        {
-          "name": "Teradyne",
-          "ticker": "TER",
-          "exchange": "NASDAQ",
-          "close": 225.77,
-          "change_pct": 6.78,
-          "volume": 4261300,
-          "ratio": 1.3,
-          "streak": 1
-        },
-        {
-          "name": "O'Reilly Automotive",
-          "ticker": "ORLY",
-          "exchange": "NASDAQ",
-          "close": 90.59,
-          "change_pct": -0.4,
-          "volume": 7698300,
-          "ratio": 1.3,
-          "streak": 1
-        },
-        {
-          "name": "Paccar",
-          "ticker": "PCAR",
-          "exchange": "NASDAQ",
-          "close": 107.06,
-          "change_pct": 0.29,
-          "volume": 4513100,
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "Alphabet Inc. (Class C)",
-          "ticker": "GOOG",
-          "exchange": "NASDAQ",
-          "close": 264.8,
-          "change_pct": -1.32,
-          "volume": 29632700,
-          "ratio": 1.2,
-          "streak": 1
-        },
-        {
-          "name": "Alphabet Inc. (Class A)",
-          "ticker": "GOOGL",
-          "exchange": "NASDAQ",
-          "close": 268.85,
-          "change_pct": -1.15,
-          "volume": 44794600,
-          "ratio": 1.2,
           "streak": 1
         }
       ]
     },
-    "all": null,
     "streaks": {
-      "2": [
-        {
-          "name": "Ferrovial",
-          "ticker": "FER",
-          "ratio": 10.3,
-          "streak": 2
-        },
-        {
-          "name": "Ciena",
-          "ticker": "CIEN",
-          "ratio": 3.3,
-          "streak": 2
-        },
-        {
-          "name": "CF Industries",
-          "ticker": "CF",
-          "ratio": 2.5,
-          "streak": 2
-        },
-        {
-          "name": "Verisk Analytics",
-          "ticker": "VRSK",
-          "ratio": 2.4,
-          "streak": 2
-        },
-        {
-          "name": "ServiceNow",
-          "ticker": "NOW",
-          "ratio": 2.4,
-          "streak": 2
-        },
-        {
-          "name": "Diamondback Energy",
-          "ticker": "FANG",
-          "ratio": 2.3,
-          "streak": 2
-        },
-        {
-          "name": "Halliburton",
-          "ticker": "HAL",
-          "ratio": 2.1,
-          "streak": 2
-        },
-        {
-          "name": "Constellation Energy",
-          "ticker": "CEG",
-          "ratio": 2.0,
-          "streak": 2
-        },
-        {
-          "name": "APA Corporation",
-          "ticker": "APA",
-          "ratio": 2.0,
-          "streak": 2
-        },
-        {
-          "name": "Apollo Global Management",
-          "ticker": "APO",
-          "ratio": 1.8,
-          "streak": 2
-        },
-        {
-          "name": "Stanley Black & Decker",
-          "ticker": "SWK",
-          "ratio": 1.7,
-          "streak": 2
-        },
-        {
-          "name": "Baker Hughes",
-          "ticker": "BKR",
-          "ratio": 1.7,
-          "streak": 2
-        },
-        {
-          "name": "Prudential Financial",
-          "ticker": "PRU",
-          "ratio": 1.7,
-          "streak": 2
-        },
-        {
-          "name": "Twilio",
-          "ticker": "TWLO",
-          "ratio": 1.7,
-          "streak": 2
-        },
-        {
-          "name": "Sempra",
-          "ticker": "SRE",
-          "ratio": 1.6,
-          "streak": 2
-        },
-        {
-          "name": "U.S. Bancorp",
-          "ticker": "USB",
-          "ratio": 1.6,
-          "streak": 2
-        },
-        {
-          "name": "KKR & Co.",
-          "ticker": "KKR",
-          "ratio": 1.6,
-          "streak": 2
-        },
-        {
-          "name": "NRG Energy",
-          "ticker": "NRG",
-          "ratio": 1.6,
-          "streak": 2
-        },
-        {
-          "name": "J.B. Hunt",
-          "ticker": "JBHT",
-          "ratio": 1.6,
-          "streak": 2
-        },
-        {
-          "name": "PPG Industries",
-          "ticker": "PPG",
-          "ratio": 1.6,
-          "streak": 2
-        },
-        {
-          "name": "eBay Inc.",
-          "ticker": "EBAY",
-          "ratio": 1.5,
-          "streak": 2
-        },
-        {
-          "name": "Vistra Corp.",
-          "ticker": "VST",
-          "ratio": 1.5,
-          "streak": 2
-        },
-        {
-          "name": "Dover Corporation",
-          "ticker": "DOV",
-          "ratio": 1.5,
-          "streak": 2
-        },
-        {
-          "name": "Hartford (The)",
-          "ticker": "HIG",
-          "ratio": 1.5,
-          "streak": 2
-        },
-        {
-          "name": "Willis Towers Watson",
-          "ticker": "WTW",
-          "ratio": 1.4,
-          "streak": 2
-        },
-        {
-          "name": "Franklin Resources",
-          "ticker": "BEN",
-          "ratio": 1.4,
-          "streak": 2
-        },
-        {
-          "name": "Loews Corporation",
-          "ticker": "L",
-          "ratio": 1.4,
-          "streak": 2
-        },
-        {
-          "name": "Nordson Corporation",
-          "ticker": "NDSN",
-          "ratio": 1.4,
-          "streak": 2
-        },
-        {
-          "name": "General Motors",
-          "ticker": "GM",
-          "ratio": 1.4,
-          "streak": 2
-        },
-        {
-          "name": "Interactive Brokers",
-          "ticker": "IBKR",
-          "ratio": 1.4,
-          "streak": 2
-        },
-        {
-          "name": "Charles Schwab Corporation",
-          "ticker": "SCHW",
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "Estée Lauder Companies (The)",
-          "ticker": "EL",
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "Fortive",
-          "ticker": "FTV",
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "CMS Energy",
-          "ticker": "CMS",
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "Paccar",
-          "ticker": "PCAR",
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "Citigroup",
-          "ticker": "C",
-          "ratio": 1.2,
-          "streak": 2
-        },
-        {
-          "name": "TKO Group Holdings",
-          "ticker": "TKO",
-          "ratio": 1.2,
-          "streak": 2
-        },
-        {
-          "name": "Rockwell Automation",
-          "ticker": "ROK",
-          "ratio": 1.2,
-          "streak": 2
-        },
-        {
-          "name": "Ball Corporation",
-          "ticker": "BALL",
-          "ratio": 1.2,
-          "streak": 2
-        },
-        {
-          "name": "Kimberly-Clark",
-          "ticker": "KMB",
-          "ratio": 1.2,
-          "streak": 2
-        },
-        {
-          "name": "FirstEnergy",
-          "ticker": "FE",
-          "ratio": 1.2,
-          "streak": 2
-        },
-        {
-          "name": "Wells Fargo",
-          "ticker": "WFC",
-          "ratio": 1.2,
-          "streak": 2
-        }
-      ],
-      "3": [
-        {
-          "name": "Shopify",
-          "ticker": "SHOP",
-          "ratio": 11.4,
-          "streak": 3
-        },
-        {
-          "name": "Honeywell Aerospace",
-          "ticker": "HONA",
-          "ratio": 5.1,
-          "streak": 3
-        },
-        {
-          "name": "Principal Financial Group",
-          "ticker": "PFG",
-          "ratio": 4.7,
-          "streak": 3
-        },
-        {
-          "name": "PNC Financial Services",
-          "ticker": "PNC",
-          "ratio": 1.9,
-          "streak": 3
-        },
-        {
-          "name": "Pinnacle West Capital",
-          "ticker": "PNW",
-          "ratio": 1.9,
-          "streak": 3
-        },
-        {
-          "name": "Broadcom",
-          "ticker": "AVGO",
-          "ratio": 1.9,
-          "streak": 3
-        },
-        {
-          "name": "Southwest Airlines",
-          "ticker": "LUV",
-          "ratio": 1.9,
-          "streak": 3
-        },
-        {
-          "name": "Adobe Inc.",
-          "ticker": "ADBE",
-          "ratio": 1.8,
-          "streak": 3
-        },
-        {
-          "name": "MetLife",
-          "ticker": "MET",
-          "ratio": 1.8,
-          "streak": 3
-        },
-        {
-          "name": "Uber",
-          "ticker": "UBER",
-          "ratio": 1.7,
-          "streak": 3
-        },
-        {
-          "name": "CSX Corporation",
-          "ticker": "CSX",
-          "ratio": 1.7,
-          "streak": 3
-        },
-        {
-          "name": "TransDigm Group",
-          "ticker": "TDG",
-          "ratio": 1.6,
-          "streak": 3
-        },
-        {
-          "name": "Ralph Lauren Corporation",
-          "ticker": "RL",
-          "ratio": 1.4,
-          "streak": 3
-        },
-        {
-          "name": "PPL Corporation",
-          "ticker": "PPL",
-          "ratio": 1.4,
-          "streak": 3
-        },
-        {
-          "name": "Evergy",
-          "ticker": "EVRG",
-          "ratio": 1.4,
-          "streak": 3
-        },
-        {
-          "name": "Regions Financial Corporation",
-          "ticker": "RF",
-          "ratio": 1.4,
-          "streak": 3
-        },
-        {
-          "name": "Skydance",
-          "ticker": "SKYD",
-          "ratio": 1.3,
-          "streak": 3
-        },
-        {
-          "name": "DTE Energy",
-          "ticker": "DTE",
-          "ratio": 1.2,
-          "streak": 3
-        }
-      ],
-      "4plus": [
-        {
-          "name": "Huntington Bancshares",
-          "ticker": "HBAN",
-          "ratio": 6.0,
-          "streak": 4
-        },
-        {
-          "name": "AutoZone",
-          "ticker": "AZO",
-          "ratio": 2.6,
-          "streak": 5
-        },
-        {
-          "name": "Jack Henry & Associates",
-          "ticker": "JKHY",
-          "ratio": 2.2,
-          "streak": 4
-        },
-        {
-          "name": "IBM",
-          "ticker": "IBM",
-          "ratio": 1.5,
-          "streak": 4
-        },
-        {
-          "name": "Camden Property Trust",
-          "ticker": "CPT",
-          "ratio": 1.5,
-          "streak": 4
-        },
-        {
-          "name": "CenterPoint Energy",
-          "ticker": "CNP",
-          "ratio": 1.5,
-          "streak": 5
-        },
-        {
-          "name": "M&T Bank",
-          "ticker": "MTB",
-          "ratio": 1.4,
-          "streak": 5
-        },
-        {
-          "name": "Citizens Financial Group",
-          "ticker": "CFG",
-          "ratio": 1.4,
-          "streak": 4
-        },
-        {
-          "name": "Fidelity National Information Services",
-          "ticker": "FIS",
-          "ratio": 1.4,
-          "streak": 4
-        },
-        {
-          "name": "Bank of America",
-          "ticker": "BAC",
-          "ratio": 1.4,
-          "streak": 4
-        },
-        {
-          "name": "Synopsys",
-          "ticker": "SNPS",
-          "ratio": 1.4,
-          "streak": 6
-        },
-        {
-          "name": "Broadridge Financial Solutions",
-          "ticker": "BR",
-          "ratio": 1.4,
-          "streak": 4
-        },
-        {
-          "name": "Alexandria Real Estate Equities",
-          "ticker": "ARE",
-          "ratio": 1.3,
-          "streak": 8
-        },
-        {
-          "name": "Fifth Third Bancorp",
-          "ticker": "FITB",
-          "ratio": 1.3,
-          "streak": 5
-        },
-        {
-          "name": "Lululemon Athletica",
-          "ticker": "LULU",
-          "ratio": 1.3,
-          "streak": 5
-        },
-        {
-          "name": "FedEx",
-          "ticker": "FDX",
-          "ratio": 1.3,
-          "streak": 5
-        },
-        {
-          "name": "Ulta Beauty",
-          "ticker": "ULTA",
-          "ratio": 1.2,
-          "streak": 9
-        }
-      ]
+      "2": [],
+      "3": [],
+      "4plus": []
     }
   },
   "notes": [
     "한국 거래량은 정규장+시간외+넥스트레이드 통합 기준이며, 통합 이력이 쌓이는 중이라 일부 종목은 정규장 기준 자동 적용(약 한 달 내 완전 전환). 스팩·거래대금 10억 미만 제외.",
     "미국은 S&P500+나스닥100 대상.",
-    "미국 종목의 거래소 표기는 실제 상장 거래소가 아니라 지수 구성 기준입니다(S&P500 편입=NYSE, 나스닥100 편입=NASDAQ으로 표시)."
+    "나스닥100 분류 정보가 아직 반영되지 않아 거래소 구분 없이 통합 표시했습니다."
   ]
 }
