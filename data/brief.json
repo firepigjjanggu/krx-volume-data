@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T05:20:54+09:00",
+  "generated_at": "2027-01-01T10:57:08+09:00",
   "status": "ok",
   "errors": [],
   "kr": {
@@ -829,76 +829,104 @@
   "us": {
     "available": true,
     "omit_reason": null,
-    "session": "2026-12-29",
-    "age_days": 3,
-    "has_exchange_split": false,
-    "nyse": null,
-    "nasdaq": null,
-    "all": {
-      "over20_count": 5,
+    "session": "2026-12-30",
+    "age_days": 2,
+    "has_exchange_split": true,
+    "nyse": {
+      "over20_count": 7,
       "threshold": 20,
       "items": [
         {
-          "name": "Carvana",
-          "ticker": "CVNA",
+          "name": "Okta, Inc.",
+          "ticker": "OKTA",
           "exchange": "NYSE",
-          "close": 79.76,
-          "change_pct": -0.2,
-          "volume": 10199700,
+          "close": 254.05,
+          "change_pct": 4.76,
+          "volume": 5827300,
+          "ratio": 1.6,
+          "streak": 1
+        },
+        {
+          "name": "Constellation Brands",
+          "ticker": "STZ",
+          "exchange": "NYSE",
+          "close": 128.14,
+          "change_pct": -2.88,
+          "volume": 2798100,
+          "ratio": 1.5,
+          "streak": 1
+        },
+        {
+          "name": "Abbott Laboratories",
+          "ticker": "ABT",
+          "exchange": "NYSE",
+          "close": 111.44,
+          "change_pct": 4.17,
+          "volume": 9941000,
+          "ratio": 1.5,
+          "streak": 1
+        },
+        {
+          "name": "Gen Digital",
+          "ticker": "GEN",
+          "exchange": "NYSE",
+          "close": 34.86,
+          "change_pct": 4.59,
+          "volume": 10217000,
           "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "Healthpeak Properties",
-          "ticker": "DOC",
+          "name": "WEC Energy Group",
+          "ticker": "WEC",
           "exchange": "NYSE",
-          "close": 20.77,
+          "close": 116.59,
+          "change_pct": -0.87,
+          "volume": 3003100,
+          "ratio": 1.4,
+          "streak": 1
+        },
+        {
+          "name": "ResMed",
+          "ticker": "RMD",
+          "exchange": "NYSE",
+          "close": 237.79,
           "change_pct": -0.76,
-          "volume": 8828300,
-          "ratio": 1.3,
+          "volume": 1364200,
+          "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "Tapestry, Inc.",
-          "ticker": "TPR",
+          "name": "Skydance",
+          "ticker": "SKYD",
           "exchange": "NYSE",
-          "close": 133.83,
-          "change_pct": 2.29,
-          "volume": 3606000,
-          "ratio": 1.3,
-          "streak": 2
-        },
-        {
-          "name": "Republic Services",
-          "ticker": "RSG",
-          "exchange": "NYSE",
-          "close": 251.84,
-          "change_pct": 0.41,
-          "volume": 1775400,
-          "ratio": 1.3,
-          "streak": 1
-        },
-        {
-          "name": "Reddit",
-          "ticker": "RDDT",
-          "exchange": "NYSE",
-          "close": 107.67,
-          "change_pct": -3.93,
-          "volume": 5193000,
+          "close": 8.13,
+          "change_pct": -6.34,
+          "volume": 28725100,
           "ratio": 1.2,
           "streak": 1
         }
       ]
     },
-    "streaks": {
-      "2": [
+    "nasdaq": {
+      "over20_count": 1,
+      "threshold": 20,
+      "items": [
         {
-          "name": "Tapestry, Inc.",
-          "ticker": "TPR",
-          "ratio": 1.3,
-          "streak": 2
+          "name": "American Electric Power",
+          "ticker": "AEP",
+          "exchange": "NASDAQ",
+          "close": 124.86,
+          "change_pct": -1.23,
+          "volume": 9349200,
+          "ratio": 2.6,
+          "streak": 1
         }
-      ],
+      ]
+    },
+    "all": null,
+    "streaks": {
+      "2": [],
       "3": [],
       "4plus": []
     }
@@ -906,6 +934,6 @@
   "notes": [
     "한국 거래량은 정규장+시간외+넥스트레이드 통합 기준이며, 통합 이력이 쌓이는 중이라 일부 종목은 정규장 기준 자동 적용(약 한 달 내 완전 전환). 스팩·거래대금 10억 미만 제외.",
     "미국은 S&P500+나스닥100 대상. 한국 데이터는 저장소 CSV 없이 공개 데이터셋만 사용했습니다(2거래일 이상 전 데이터일 수 있음).",
-    "나스닥100 분류 정보가 아직 반영되지 않아 거래소 구분 없이 통합 표시했습니다."
+    "미국 종목의 거래소 표기는 실제 상장 거래소가 아니라 지수 구성 기준입니다(S&P500 편입=NYSE, 나스닥100 편입=NASDAQ으로 표시)."
   ]
 }
