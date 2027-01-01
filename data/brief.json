@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T10:57:08+09:00",
+  "generated_at": "2027-01-02T05:38:10+09:00",
   "status": "ok",
   "errors": [],
   "kr": {
@@ -830,7 +830,7 @@
     "available": true,
     "omit_reason": null,
     "session": "2026-12-30",
-    "age_days": 2,
+    "age_days": 3,
     "has_exchange_split": true,
     "nyse": {
       "over20_count": 7,
