@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T05:38:10+09:00",
+  "generated_at": "2027-01-02T11:01:57+09:00",
   "status": "ok",
   "errors": [],
   "kr": {
@@ -829,97 +829,267 @@
   "us": {
     "available": true,
     "omit_reason": null,
-    "session": "2026-12-30",
-    "age_days": 3,
+    "session": "2026-12-31",
+    "age_days": 2,
     "has_exchange_split": true,
     "nyse": {
-      "over20_count": 7,
+      "over20_count": 23,
       "threshold": 20,
       "items": [
         {
-          "name": "Okta, Inc.",
-          "ticker": "OKTA",
+          "name": "Freeport-McMoRan",
+          "ticker": "FCX",
           "exchange": "NYSE",
-          "close": 254.05,
-          "change_pct": 4.76,
-          "volume": 5827300,
+          "close": 56.3,
+          "change_pct": 12.53,
+          "volume": 42517600,
+          "ratio": 3.5,
+          "streak": 1
+        },
+        {
+          "name": "News Corp (Class B)",
+          "ticker": "NWS",
+          "exchange": "NYSE",
+          "close": 29.61,
+          "change_pct": -1.33,
+          "volume": 3339500,
+          "ratio": 3.1,
+          "streak": 1
+        },
+        {
+          "name": "News Corp (Class A)",
+          "ticker": "NWSA",
+          "exchange": "NYSE",
+          "close": 26.12,
+          "change_pct": -0.99,
+          "volume": 10075500,
+          "ratio": 3.0,
+          "streak": 1
+        },
+        {
+          "name": "Omnicom Group",
+          "ticker": "OMC",
+          "exchange": "NYSE",
+          "close": 89.82,
+          "change_pct": -1.92,
+          "volume": 7841700,
+          "ratio": 2.8,
+          "streak": 1
+        },
+        {
+          "name": "Fox Corporation (Class B)",
+          "ticker": "FOX",
+          "exchange": "NYSE",
+          "close": 65.56,
+          "change_pct": -1.07,
+          "volume": 3059500,
+          "ratio": 2.6,
+          "streak": 1
+        },
+        {
+          "name": "Live Nation Entertainment",
+          "ticker": "LYV",
+          "exchange": "NYSE",
+          "close": 186.73,
+          "change_pct": -3.34,
+          "volume": 5365300,
+          "ratio": 2.0,
+          "streak": 1
+        },
+        {
+          "name": "Fox Corporation (Class A)",
+          "ticker": "FOXA",
+          "exchange": "NYSE",
+          "close": 73.55,
+          "change_pct": -0.85,
+          "volume": 8976900,
+          "ratio": 1.8,
+          "streak": 1
+        },
+        {
+          "name": "Chevron Corporation",
+          "ticker": "CVX",
+          "exchange": "NYSE",
+          "close": 215.87,
+          "change_pct": 1.29,
+          "volume": 12624200,
+          "ratio": 1.7,
+          "streak": 1
+        },
+        {
+          "name": "ExxonMobil",
+          "ticker": "XOM",
+          "exchange": "NYSE",
+          "close": 163.73,
+          "change_pct": 1.19,
+          "volume": 22163400,
+          "ratio": 1.7,
+          "streak": 1
+        },
+        {
+          "name": "Kinder Morgan",
+          "ticker": "KMI",
+          "exchange": "NYSE",
+          "close": 33.37,
+          "change_pct": -1.97,
+          "volume": 19563500,
+          "ratio": 1.7,
+          "streak": 1
+        },
+        {
+          "name": "Targa Resources",
+          "ticker": "TRGP",
+          "exchange": "NYSE",
+          "close": 311.31,
+          "change_pct": -2.31,
+          "volume": 1994300,
           "ratio": 1.6,
           "streak": 1
         },
         {
-          "name": "Constellation Brands",
-          "ticker": "STZ",
+          "name": "Reddit",
+          "ticker": "RDDT",
           "exchange": "NYSE",
-          "close": 128.14,
-          "change_pct": -2.88,
-          "volume": 2798100,
+          "close": 104.87,
+          "change_pct": -2.53,
+          "volume": 7194300,
+          "ratio": 1.6,
+          "streak": 1
+        },
+        {
+          "name": "Oneok",
+          "ticker": "OKE",
+          "exchange": "NYSE",
+          "close": 92.98,
+          "change_pct": -2.02,
+          "volume": 5456100,
+          "ratio": 1.6,
+          "streak": 1
+        },
+        {
+          "name": "TKO Group Holdings",
+          "ticker": "TKO",
+          "exchange": "NYSE",
+          "close": 220.12,
+          "change_pct": -1.89,
+          "volume": 1849400,
+          "ratio": 1.6,
+          "streak": 1
+        },
+        {
+          "name": "Schlumberger",
+          "ticker": "SLB",
+          "exchange": "NYSE",
+          "close": 46.65,
+          "change_pct": -0.89,
+          "volume": 15155900,
           "ratio": 1.5,
           "streak": 1
         },
         {
-          "name": "Abbott Laboratories",
-          "ticker": "ABT",
+          "name": "Mastercard",
+          "ticker": "MA",
           "exchange": "NYSE",
-          "close": 111.44,
-          "change_pct": 4.17,
-          "volume": 9941000,
-          "ratio": 1.5,
-          "streak": 1
-        },
-        {
-          "name": "Gen Digital",
-          "ticker": "GEN",
-          "exchange": "NYSE",
-          "close": 34.86,
-          "change_pct": 4.59,
-          "volume": 10217000,
+          "close": 663.6,
+          "change_pct": -1.91,
+          "volume": 3811400,
           "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "WEC Energy Group",
-          "ticker": "WEC",
+          "name": "EchoStar",
+          "ticker": "ECHO",
           "exchange": "NYSE",
-          "close": 116.59,
-          "change_pct": -0.87,
-          "volume": 3003100,
+          "close": 98.9,
+          "change_pct": -0.62,
+          "volume": 4522500,
           "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "ResMed",
-          "ticker": "RMD",
+          "name": "Occidental Petroleum",
+          "ticker": "OXY",
           "exchange": "NYSE",
-          "close": 237.79,
-          "change_pct": -0.76,
-          "volume": 1364200,
+          "close": 53.13,
+          "change_pct": 0.55,
+          "volume": 10764800,
           "ratio": 1.4,
           "streak": 1
         },
         {
-          "name": "Skydance",
-          "ticker": "SKYD",
+          "name": "Charter Communications",
+          "ticker": "CHTR",
           "exchange": "NYSE",
-          "close": 8.13,
-          "change_pct": -6.34,
-          "volume": 28725100,
+          "close": 177.66,
+          "change_pct": -0.86,
+          "volume": 3541000,
+          "ratio": 1.3,
+          "streak": 1
+        },
+        {
+          "name": "Visa Inc.",
+          "ticker": "V",
+          "exchange": "NYSE",
+          "close": 434.24,
+          "change_pct": -2.0,
+          "volume": 7155000,
+          "ratio": 1.3,
+          "streak": 1
+        },
+        {
+          "name": "Delta Air Lines",
+          "ticker": "DAL",
+          "exchange": "NYSE",
+          "close": 81.71,
+          "change_pct": -3.27,
+          "volume": 6616000,
+          "ratio": 1.2,
+          "streak": 1
+        },
+        {
+          "name": "Devon Energy",
+          "ticker": "DVN",
+          "exchange": "NYSE",
+          "close": 44.02,
+          "change_pct": -0.02,
+          "volume": 14893300,
+          "ratio": 1.2,
+          "streak": 1
+        },
+        {
+          "name": "Carrier Global",
+          "ticker": "CARR",
+          "exchange": "NYSE",
+          "close": 47.41,
+          "change_pct": -4.03,
+          "volume": 9821600,
           "ratio": 1.2,
           "streak": 1
         }
       ]
     },
     "nasdaq": {
-      "over20_count": 1,
+      "over20_count": 2,
       "threshold": 20,
       "items": [
         {
-          "name": "American Electric Power",
-          "ticker": "AEP",
+          "name": "Take-Two Interactive",
+          "ticker": "TTWO",
           "exchange": "NASDAQ",
-          "close": 124.86,
-          "change_pct": -1.23,
-          "volume": 9349200,
-          "ratio": 2.6,
+          "close": 204.85,
+          "change_pct": -0.45,
+          "volume": 3844500,
+          "ratio": 1.3,
+          "streak": 1
+        },
+        {
+          "name": "Baker Hughes",
+          "ticker": "BKR",
+          "exchange": "NASDAQ",
+          "close": 47.83,
+          "change_pct": -1.54,
+          "volume": 9221400,
+          "ratio": 1.2,
           "streak": 1
         }
       ]
